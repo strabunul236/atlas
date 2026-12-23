@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# datasets are downloaded, not stored here
+data/
